@@ -1,4 +1,3 @@
-```md
 <h1 align="center">Hi 👋, I'm Sebastian</h1>
 
 <h3 align="center">
@@ -24,7 +23,7 @@ Full Stack Software Developer passionate about technology, innovation, scalable 
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
     <img src="https://skillicons.dev/icons?i=js" height="45"/>
   </a>
-  
+
   <a href="https://www.typescriptlang.org/" target="_blank">
     <img src="https://skillicons.dev/icons?i=ts" height="45"/>
   </a>
@@ -108,7 +107,7 @@ Full Stack Software Developer passionate about technology, innovation, scalable 
 
 <p align="left">
   <a href="https://www.microsoft.com/en-us/sql-server" target="_blank">
-    <img src="https://skillicons.dev/icons?i=mysql" height="45"/>
+    <img src="https://cdn.worldvectorlogo.com/logos/microsoft-sql-server-1.svg" height="45"/>
   </a>
 
   <a href="https://www.mysql.com/" target="_blank">
@@ -178,4 +177,3 @@ Experienced using AI-powered development tools, LLMs, and intelligent agents for
 <p align="center">
   ⭐ Always learning, building, and innovating.
 </p>
-```
